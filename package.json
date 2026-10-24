@@ -2,6 +2,9 @@
   "name": "elvin-web",
   "type": "module",
   "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/react": "^19.3.0",
