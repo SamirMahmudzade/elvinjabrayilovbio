@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
   SpotifyLogo,
   YoutubeLogo,
@@ -23,6 +23,13 @@ interface VideoItem {
 }
 
 const VIDEOS: VideoItem[] = [
+  {
+    id: '5',
+    title: 'Sarı',
+    category: 'Rəsmi klip',
+    duration: '3:20',
+    youtubeId: 'gxA2JTlQ3Vo',
+  },
   {
     id: '1',
     title: 'Sıfırdan Başladım',
@@ -203,10 +210,10 @@ export default function App() {
             </div>
             <div className="overflow-hidden">
               <div className="flex items-center gap-2">
-                <p className="text-xs font-semibold text-[#FFFFFF] truncate">Sıfırdan Başladım</p>
+                <p className="text-xs font-semibold text-[#FFFFFF] truncate">{VIDEOS[0].title}</p>
                 <span className="font-mono text-[9px] px-1.5 py-0.2 rounded bg-[#272727] text-[#FFFFFF] uppercase">Yeni</span>
               </div>
-              <p className="text-[11px] text-[#9B9B9B] font-mono">Rəsmi klip • 2:09</p>
+              <p className="text-[11px] text-[#9B9B9B] font-mono">Rəsmi klip • {VIDEOS[0].duration}</p>
             </div>
           </div>
           <div className="flex items-center gap-1.5 text-xs font-mono text-[#9B9B9B] group-hover:text-[#FFFFFF] transition-colors pr-1">
